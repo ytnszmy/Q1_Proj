@@ -1,0 +1,6 @@
+# Comment
+#*.log          # ignore all .log files
+#node_modules/  # ignore a directory
+#!important.log # exception — don't ignore this specific file
+#build/         # ignore build directory anywhere
+#/build/        # ignore build only in root
